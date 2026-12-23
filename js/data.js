@@ -16,7 +16,7 @@ window.B961 = {
     { id: "leb", cat: "burgers", name: { en: "Lebanese Burger", ar: "برغر لبناني" }, desc: { en: "Thick grilled beef patty, crispy fries and coleslaw in a toasted brioche bun.", ar: "لحمة بقر سميكة مشوية، بطاطا مقرمشة وكولسلو بخبز بريوش محمّص." }, price: 420, best: true, img: "img/m/leb.webp" },
     { id: "cheese", cat: "burgers", name: { en: "Cheese Burger", ar: "تشيز برغر" }, desc: { en: "Thick grilled beef patty under melted cheese, in a toasted brioche bun.", ar: "لحمة بقر سميكة مشوية مع جبنة سايحة بخبز بريوش محمّص." }, price: 450, best: true, img: "img/m/cheese.webp" },
     { id: "leb-egg", cat: "burgers", name: { en: "Lebanese Egg Burger", ar: "برغر لبناني مع بيضة" }, desc: { en: "The Lebanese Burger with a fried egg on top.", ar: "البرغر اللبناني وفوقه بيضة مقلية." }, price: 450, best: true, img: "img/m/leb-egg.webp" },
-    { id: "cheese-egg", cat: "burgers", name: { en: "Cheese Egg Burger", ar: "تشيز برغر مع بيضة" }, desc: { en: "Melted cheese and a fried egg in a toasted brioche bun.", ar: "جبنة سايحة وبيضة مقلية بخبز بريوش محمّص." }, price: 480, img: "img/m/cheese-egg.webp" },
+    { id: "cheese-egg", cat: "burgers", name: { en: "Cheese Egg Burger", ar: "تشيز برغر مع بيضة" }, desc: { en: "Melted cheese and a fried egg in a toasted brioche bun.", ar: "جبنة سايحة وبيضة مقلية بخبز بريوش محمّص." }, opts: [{ en: "Beef", ar: "لحمة", price: 480 }, { en: "Chicken", ar: "دجاج", price: 480 }], img: "img/m/cheese-egg.webp" },
     { id: "escalope", cat: "burgers", name: { en: "Escalope Burger", ar: "سكالوب برغر" }, desc: { en: "Crispy breaded chicken escalope and golden fries in a toasted brioche bun.", ar: "سكالوب دجاج مقرمش وبطاطا بخبز بريوش محمّص." }, price: 520, best: true, img: "img/m/escalope.webp" },
     { id: "tawook-burger", cat: "burgers", name: { en: "Tawook Burger", ar: "طاووق برغر" }, desc: { en: "Grilled chicken tawook with crispy fries in a toasted brioche bun.", ar: "طاووق دجاج مشوي مع بطاطا مقرمشة بخبز بريوش محمّص." }, price: 430, best: true, img: "img/m/tawook-burger.webp" },
     { id: "chicken", cat: "burgers", name: { en: "Chicken Burger", ar: "تشيكن برغر" }, desc: { en: "Grilled seasoned chicken breast with crispy fries in a toasted brioche bun.", ar: "صدر دجاج متبّل ومشوي مع بطاطا مقرمشة بخبز بريوش محمّص." }, price: 360, img: "img/m/chicken.webp" },
@@ -61,6 +61,7 @@ window.B961 = {
   offers: [],
   info: {
     insta: "kaftawook", wa: "9613005090", phone: "03 005 090",
+    addr: { en: "Borj Abi Haidar, near Al Ajina Al Zahabiya bakery", ar: "برج أبي حيدر، حد أفران العجينة الذهبية" }, map: "أفران العجينة الذهبية برج أبي حيدر بيروت",
     rate: 89500, // LBP per 1 USD
     hours: { open: 13, close: 23 },
     announce: { on: false, en: "", ar: "" },

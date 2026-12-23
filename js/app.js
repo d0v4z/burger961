@@ -165,6 +165,7 @@
     $$('[data-from]').forEach(function (e) { var p = low(e.dataset.from); e.textContent = p ? e.dataset[ar() ? 'preAr' : 'preEn'] + '\u2066' + lbp(p) + ' LBP (' + usd(p) + ')\u2069' : ''; });
     $$('[data-wa]').forEach(function (a) { a.href = 'https://wa.me/' + WAN() + '?text=' + encodeURIComponent(tr('Hi Burger961! ', 'مرحبا Burger961! ')); });
     $$('[data-ig]').forEach(function (a) { a.href = 'https://www.instagram.com/' + D.info.insta + '/'; var s = $('span[dir]', a); if (s) s.textContent = '@' + D.info.insta; });
+    $$('[data-map]').forEach(function (a) { a.closest('li').hidden = !D.info.addr; if (D.info.addr) { $('span', a).textContent = tx(D.info.addr); a.href = 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(D.info.map || D.info.addr.ar); } });
     $$('[data-phonetxt]').forEach(function (e) { e.textContent = D.info.phone; e.closest('a').href = 'tel:+961' + String(D.info.phone).replace(/\D/g, '').replace(/^(961|0)/, ''); });
     home(); menu(); table(); order(); counts(); status(); watch();
   }

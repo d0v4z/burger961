@@ -41,13 +41,13 @@ h2{font-size:clamp(36px,5.6vw,80px)}html[lang=ar] h2{font-size:clamp(32px,4.8vw,
 .hero{height:205vh;height:205svh;position:relative;background:var(--y);color:var(--k)}
 .stage{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;display:grid;grid-template-rows:1fr auto;padding:68px var(--pad) max(26px,env(safe-area-inset-bottom))}
 /* the logo: BURGER, then the 961 burger. Stacked on phones, one line on wide screens */
-.lg{--u:min(calc((100vw - 2*var(--pad))/446*.8),calc((100svh - 372px)/690));position:relative;margin:auto;width:calc(446*var(--u));height:calc(690*var(--u))}
+.lg{--u:min(calc((100vw - 2*var(--pad))/446*.8),calc((100svh - 396px)/690));position:relative;margin:auto;width:calc(446*var(--u));height:calc(690*var(--u))}
 .lg svg{display:block;overflow:visible}#lgW{width:100%;height:auto}.em{position:absolute;inset:auto 0 0;height:calc(522*var(--u))}.em svg{position:absolute;inset:0;width:100%;height:100%}#lgW{position:relative;z-index:1}
 .copy{position:relative;z-index:3;display:grid;gap:14px}
 .copy h1{font-size:clamp(34px,9.400vw,68px)}html[lang=ar] .copy h1{font-size:clamp(31px,8.200vw,58px)}
 .copy p{font-weight:500;font-size:clamp(15.500px,1.4vw,18px);line-height:1.55}
 .ctas{display:flex;flex-wrap:wrap;gap:10px;margin-top:6px}
-@media(min-width:760px){.lg{--u:min(calc((100vw - 2*var(--pad))/1336),calc((100svh - 330px)/522));width:calc(1336*var(--u));height:calc(522*var(--u));direction:ltr}#lgW{position:absolute;width:calc(895*var(--u));left:0;top:calc(135*var(--u))}.em{left:auto;right:0;top:0;bottom:auto;width:calc(446*var(--u))}
+@media(min-width:760px){.lg{--u:min(calc((100vw - 2*var(--pad))/1336),calc((100svh - 340px)/522));width:calc(1336*var(--u));height:calc(522*var(--u));direction:ltr}#lgW{position:absolute;width:calc(895*var(--u));left:0;top:calc(135*var(--u))}.em{left:auto;right:0;top:0;bottom:auto;width:calc(446*var(--u))}
 .copy{grid-template-columns:1fr auto;align-items:end;column-gap:40px;row-gap:10px}.copy h1{grid-row:1/3}.copy p{text-align:end}.copy .ctas{justify-content:flex-end}}
 @media(max-width:480px){.copy .ctas{display:grid;grid-template-columns:1.25fr 1fr}.copy .btn{padding:0 10px}}
 @keyframes drop{0%{transform:translateY(-115vh)}68%{transform:translateY(0) scale(1.012,.975)}100%{transform:none}}
@@ -101,7 +101,7 @@ h2{font-size:clamp(36px,5.6vw,80px)}html[lang=ar] h2{font-size:clamp(32px,4.8vw,
 .bun{padding:clamp(76px,10vw,150px) var(--pad) 120px}
 .bun .g{display:grid;gap:44px;margin-top:30px;align-items:start}@media(min-width:800px){.bun .g{grid-template-columns:1.1fr 1fr;gap:80px}}
 .bun .g p{color:var(--m);margin-top:6px}.bun .ctas{margin-top:26px}
-.bun ul a{display:flex;align-items:center;gap:16px;min-height:66px;border-bottom:1px solid var(--h);font-size:18px;font-weight:500;transition:padding .4s var(--e),color .25s}.bun ul li:first-child a{border-top:1px solid var(--h)}.bun ul svg{width:21px;flex:none;color:var(--y)}
+.bun ul a{display:flex;align-items:center;gap:16px;min-height:66px;line-height:1.35;padding:10px 0;border-bottom:1px solid var(--h);font-size:18px;font-weight:500;transition:padding .4s var(--e),color .25s}.bun ul li:first-child a{border-top:1px solid var(--h)}.bun ul svg{width:21px;flex:none;color:var(--y)}
 @media(hover:hover){.bun ul a:hover{padding-inline-start:10px;color:var(--y)}}
 .fl{display:flex;flex-wrap:wrap;gap:4px 28px;margin-top:clamp(50px,7vw,90px);align-items:center;color:var(--m);font-size:15px}.fl a{min-height:44px;display:inline-flex;align-items:center;transition:color .2s}@media(hover:hover){.fl a:hover{color:var(--w)}}.fl .by{margin-inline-start:auto}@media(max-width:700px){.fl .by{margin:0;width:100%}}
 /* reveals */
@@ -143,3 +143,4 @@ h2{font-size:clamp(36px,5.6vw,80px)}html[lang=ar] h2{font-size:clamp(32px,4.8vw,
 .bite img{position:absolute;inset:0;margin:auto;width:min(58vw,380px);opacity:0;transform:scale(.94);transition:transform .4s var(--e),opacity .2s}
 .bite.cl b,.bt .bite b{transform:none}.bite.cl img,.bt .bite img{opacity:1;transform:none}.bt .bite *{transition:none}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.hero{height:auto}.blk{margin-top:0}.rv{opacity:1;transform:none}.feast img{transform:none}}
+@media(max-width:480px){.grid .it:not(.wide) .qb:not(.z) button{min-width:36px}.grid .it:not(.wide) .qb b{min-width:14px}}
